@@ -11,3 +11,20 @@
 В любом случае, меня зовут Hfic.Samin, и потому что бы ни случилось, мы можем всё сделать сами.
 
 Диджейский софт может как и раньше обрабатывать подключения, впоследствии корректируя их вес, анализируя log файл.
+
+# Events
+## 1.Semaphores Sema4 init 
+objReality.arrPlayerEvent.bIzAborted			=false;
+objReality.arrPlayerEvent.bIzConnecting			=false;
+objReality.arrPlayerEvent.bIzCanPlay			=false;
+objReality.arrPlayerEvent.bIzCanPlayThrough		=false;
+objReality.arrPlayerEvent.bIzError			=false;
+objReality.arrPlayerEvent.bIzEndedAudio			=false;
+objReality.arrPlayerEvent.bIzHumanEvent			=false;
+objReality.arrPlayerEvent.bIzLoadingAudio		=false;
+objReality.arrPlayerEvent.bIzListenerPressPlay		=false;
+objReality.arrPlayerEvent.bIzPlaying			=false;
+objReality.arrPlayerEvent.bIzPausedAudio		=false;
+objReality.arrPlayerEvent.bIzStalled			=false;
+objReality.arrPlayerEvent.bIzStoppedAudio		=false;
+objReality.arrPlayerEvent.bIzWaitingWhilePlaying	=false;
