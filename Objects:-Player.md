@@ -1,4 +1,4 @@
-# EDRO Player /EDRO/4.Objects Write Listener Display Element Player 
+# EDRO Player /EDRO/4.Objects/Write/Listener/Display/Element/Player/Player.php
 ## Отправка сообщения в плеер:
 Для того, чтобы отправить сообщение в HiFiIntelligentClub, начиная с версии 2, можно будет делать это используя метатеги id3 v1, поле COMMENT, в которое нужно записать сообщение следующего вида: DjMsg: Язык сообщения, страна радиостанции(optional): Ваше сообщение.
 
