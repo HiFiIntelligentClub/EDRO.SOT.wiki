@@ -10,22 +10,22 @@
 
 В любом случае, меня зовут Hfic.Samin, и потому что бы ни случилось, мы можем всё сделать сами.
 
-Диджейский софт может как и раньше обрабатывать подключения, впоследствии корректируя их вес, анализируя log файл.
+Диджейский софт может как и раньше обрабатывать подключения, в последствии корректируя их вес, анализируя log файл.
 
 # Events
 ## 1.Semaphores Sema4 init 
-objReality.arrPlayerEvent.bIzAborted			=false;<br/>
-objReality.arrPlayerEvent.bIzConnecting			=false;<br/>
-objReality.arrPlayerEvent.bIzCanPlay			=false;<br/>
-objReality.arrPlayerEvent.bIzCanPlayThrough		=false;<br/>
-objReality.arrPlayerEvent.bIzError			=false;<br/>
-objReality.arrPlayerEvent.bIzEndedAudio			=false;<br/>
-objReality.arrPlayerEvent.bIzHumanEvent			=false;<br/>
-objReality.arrPlayerEvent.bIzLoadingAudio		=false;<br/>
-objReality.arrPlayerEvent.bIzListenerPressPlay		=false;<br/>
-objReality.arrPlayerEvent.bIzPlaying			=false;<br/>
-objReality.arrPlayerEvent.bIzPausedAudio		=false;<br/>
-objReality.arrPlayerEvent.bIzStalled			=false;<br/>
-objReality.arrPlayerEvent.bIzStoppedAudio		=false;<br/>
-objReality.arrPlayerEvent.bIzWaitingWhilePlaying	=false;<br/>
+objReality.arrPlayerEvent.bIzAborted             =false;<br/>
+objReality.arrPlayerEvent.bIzConnecting          =false;<br/>
+objReality.arrPlayerEvent.bIzCanPlay             =false;<br/>
+objReality.arrPlayerEvent.bIzCanPlayThrough      =false;<br/>
+objReality.arrPlayerEvent.bIzError               =false;<br/>
+objReality.arrPlayerEvent.bIzEndedAudio          =false;<br/>
+objReality.arrPlayerEvent.bIzHumanEvent          =false;<br/>
+objReality.arrPlayerEvent.bIzLoadingAudio        =false;<br/>
+objReality.arrPlayerEvent.bIzListenerPressPlay   =false;<br/>
+objReality.arrPlayerEvent.bIzPlaying             =false;<br/>
+objReality.arrPlayerEvent.bIzPausedAudio         =false;<br/>
+objReality.arrPlayerEvent.bIzStalled             =false;<br/>
+objReality.arrPlayerEvent.bIzStoppedAudio        =false;<br/>
+objReality.arrPlayerEvent.bIzWaitingWhilePlaying =false;<br/>
 <br/>
