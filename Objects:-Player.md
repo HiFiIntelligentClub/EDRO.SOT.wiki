@@ -14,17 +14,18 @@
 
 # Events
 ## 1.Semaphores Sema4 init 
-objReality.arrPlayerEvent.bIzAborted			=false;
-objReality.arrPlayerEvent.bIzConnecting			=false;
-objReality.arrPlayerEvent.bIzCanPlay			=false;
-objReality.arrPlayerEvent.bIzCanPlayThrough		=false;
-objReality.arrPlayerEvent.bIzError			=false;
-objReality.arrPlayerEvent.bIzEndedAudio			=false;
-objReality.arrPlayerEvent.bIzHumanEvent			=false;
-objReality.arrPlayerEvent.bIzLoadingAudio		=false;
-objReality.arrPlayerEvent.bIzListenerPressPlay		=false;
-objReality.arrPlayerEvent.bIzPlaying			=false;
-objReality.arrPlayerEvent.bIzPausedAudio		=false;
-objReality.arrPlayerEvent.bIzStalled			=false;
-objReality.arrPlayerEvent.bIzStoppedAudio		=false;
-objReality.arrPlayerEvent.bIzWaitingWhilePlaying	=false;
+objReality.arrPlayerEvent.bIzAborted			=false;<br/>
+objReality.arrPlayerEvent.bIzConnecting			=false;<br/>
+objReality.arrPlayerEvent.bIzCanPlay			=false;<br/>
+objReality.arrPlayerEvent.bIzCanPlayThrough		=false;<br/>
+objReality.arrPlayerEvent.bIzError			=false;<br/>
+objReality.arrPlayerEvent.bIzEndedAudio			=false;<br/>
+objReality.arrPlayerEvent.bIzHumanEvent			=false;<br/>
+objReality.arrPlayerEvent.bIzLoadingAudio		=false;<br/>
+objReality.arrPlayerEvent.bIzListenerPressPlay		=false;<br/>
+objReality.arrPlayerEvent.bIzPlaying			=false;<br/>
+objReality.arrPlayerEvent.bIzPausedAudio		=false;<br/>
+objReality.arrPlayerEvent.bIzStalled			=false;<br/>
+objReality.arrPlayerEvent.bIzStoppedAudio		=false;<br/>
+objReality.arrPlayerEvent.bIzWaitingWhilePlaying	=false;<br/>
+<br/>
