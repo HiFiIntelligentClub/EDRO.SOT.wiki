@@ -29,3 +29,12 @@ objReality.arrPlayerEvent.bIzStalled             =false;<br/>
 objReality.arrPlayerEvent.bIzStoppedAudio        =false;<br/>
 objReality.arrPlayerEvent.bIzWaitingWhilePlaying =false;<br/>
 <br/>
+
+HiFiIntelligentClub (HIC) Плеер переходит на версию 2.0.0.DEV.1
+Плеер имеет два типа событий: Пользовательский(Человеческий) и автоматический(события вызванные не человеком).
+
+Мы будем посылать радио диджеям события "Пользователь нажал на стоп".
+GET you_radio ?strUserEvent="Stop". К вам пришёл HiFiIntelligentClub
+GET you_radio ?strUserEvent="HiFiIntelligentClub Have a good day"
+Документация тут: https://github.com/HiFiIntelligentClub/EDRO/wiki/Player
+Documentation is in progress. We are creating the documentataion right now.
