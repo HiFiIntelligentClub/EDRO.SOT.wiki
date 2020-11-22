@@ -3,6 +3,17 @@
 ### Отправка сообщения в плеер:
 Для того, чтобы отправить сообщение в HiFiIntelligentClub, начиная с версии 2, можно будет делать это используя метатеги id3 v1, поле COMMENT, в которое нужно записать сообщение следующего вида: DjMsg: Язык сообщения, страна радиостанции(optional): Ваше сообщение.
 
+ООП
+*Event:
+objEvent.objPlayer.arr
+*Design:
+*objDesign.
+*Reality:
+objReality.
+*Objects:
+objObjects.
+
+
 ### Нравится
 Для того, чтобы реализовать кнопку "Нравится", мы будем использовать HTTP запросы следующего вида: GET http://stream4.dancewave.online:8080/dance.mp3?like=1.. или POST http://stream4.dancewave.online:8080/dance.mp3 {like:1, from: HiFiIntelligentClub}.
 
