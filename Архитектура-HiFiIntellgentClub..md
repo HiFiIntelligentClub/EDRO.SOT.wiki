@@ -1,4 +1,4 @@
-### 1.Buffering oben videobuffer
+### 1.Buffering open videobuffer
 ### 2.EDRO
 ### 3.Objects -> EDRO
 ### 4.Close videobuffer
