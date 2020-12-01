@@ -1,67 +1,68 @@
-//© A.A.CheckMaRev assminog@gmail.com tubmulur@yandex.ru 2020
-//strNDigit Level 0 //[Vv]Event Global
-CLASSES:
-1.HIC //Главные параметры и функции смистемы HiFiIntelligentClub
-2.CMD //Работа с входящей коммандой
-3.GENRE //Работа со стилями и жанрами
-4.PHRASE //Работа с фразой
-5.CONNECTION //Работа с соединением
-6.MANY //Работа с множеством
-7.О2О //Работа с О2О
-8.FLOAT //Работа с плавающей запятой
-9.DIGIT //Цифровой экран
-10.ALLINPUT //(Все входящие данные)
-11.URL //Строка браузера URL
-12.RCE //Функции Благословенного RCE.Framework
-
-HIC function _Report($str)
-CMD function сКлючь()
-HIC function arrAllEventIncomeParametrsDefault()
-CMD function сЗаменаСлэшУЕ($_сВход)
-GENRE function мЖанр_мЯзык_мТранскрипция($сВход) //inspired by Ferry Corsten and Armin van Buuren
-PHRASE function сНачДоСимвола($_сВход, $с_Символ='?') // Слово
-PHRASE function сНачОтСимвола($_сВход, $с_Символ='?') // Слово
-PHRASE function сНачОтДоСимвола($_сСтр, $_сОт, $_сДо, $_nu1BeginOffset=1)
-PHRASE function сРеверс($_сСтр)
-PHRASE function сКонцОтДоСимвола($_сСтр, $_сОт, $_сДо, $_nu1BeginOffset=1)
-CMD function мУрлРазобратьПоток($_сСтр) 	//Разобрать стрим. Сергею Корякину и его коллеге в Ролексе Вадим Раскумандрину
-PHRASE function сКонцДоСимвола($_сСтр, $_сОт)
-SOCK function фCreateListen_lnSock($_сСтр)
-GENRE function фЖанрОтСлушателя($мВозможныеЖанры, $_сЖанрОтСлушателя)
-MANY function фДубль($_м_оСтанция, $_оСтанция) // ifDoubles - will compare all genres of station and station name. 
-MANY function фУникальный($мОбработанныеСвойства, $_сТекущееСвойство)
-GENRE function мФразы($_сФраза) /* Could be inputed by anyone and after that used in pfrase inspired Armin van Buuren */
-PHRASE function сДляСравнения($с_Вход)
-GENRE  function сДляСравнения($с_Вход)
-PHRASE function мСобратьФразы($_сВход, $_сБолМал='Нетрог') //'Бол'/'Мал'/'Нетрог'/'МалДиректор'
-О2О function мСобратьO2o($_сВход) // Слово
-PHRASE function сДоСимвола($_сВход, $с_Символ='?') // Слово
-PHRASE function сОтСимвола($_сВход, $с_Символ='?') // Слово
-PHRASE function чРосХэш($_сВход) // 
-FLOAT function intRoundUp($_float)
-DIGIT function strNDigit($_intN, $_str, $strPos="fromBegin", $_strNULLSymbol='_') //suffix/prefix
-DIGIT function strNDigitVisible($_intN, $_str, $_strShowFrom='fromEnd')  //fromEnd/FromBegin
-DIGIT function strNDigitMainTrace($_float)
-DIGIT function strNDigitMicroTrace($_int)
-PHRASE function сПреобразовать($_сСтрока, $_сНаправление="вСтроку") //:вСтроку/вКоманду
-PHRASE function сКодировать($_сСтрокаДляКодирования, $_сДействие='к', $_сКлючь="HiFiIntelligentClub") //E or  /d
-PHRASE function strEncode2($_str)
-PHRASE function strEncode($_strString, $_strKey, $_strAct='e') //E or  /d
-PHRASE function rmLb($_str)
-PHRASE function bIzEvent($_strEvent, $_strRequest)
-CMD function arrEventLink($_arrParams, $_strGroove, $_strGrooveData='', $_bIzClearName=false, $strPage=0)
-CMD function strQuery($_strEvent, $_strRequest)
-ALLINPUT /*!*/function strSafeUsers($_strRequest)
-/*function _ExitOnUndefunedAction($_strIncomeName)
-CMD function arrGetEventSetter()
-CMD function arrEventParams2Array($_strQuery)
-CMD function arrRestrictAndReportActionAndParametrs($_arrIncome, $_strReplaceName='', $_strReplaceValue='')
-CMD function arrPrepare($_strQuery, $_arrDataTypes=array())
-CMD function arrPrepare2($_strQuery, $_arrDataTypes=array())
-URL function strGetDomainName()
-URL function strGetServerName()
-HIC function strGetDefaultLanguage()
-RCE function strParType($_strParName)
-CMD function strArrayRec2JS($_arrParams, $_strLayerName='', $bIzFormat=false, $strFormatLR='')
-CMD function strArray2JS($_arrParams, $_strArrName='')
-О2О function _DropTheSessionDust()
+//© A.A.CheckMaRev assminog@gmail.com tubmulur@yandex.ru 2020 <br/>
+//strNDigit Level 0 //[Vv]Event Global<br/>
+CLASSES:<br/>
+1.HIC //Главные параметры и функции смистемы HiFiIntelligentClub<br/>
+2.CMD //Работа с входящей коммандой<br/>
+3.GENRE //Работа со стилями и жанрами<br/>
+4.PHRASE //Работа с фразой<br/>
+5.CONNECTION //Работа с соединением<br/>
+6.MANY //Работа с множеством<br/>
+7.О2О //Работа с О2О<br/>
+8.FLOAT //Работа с плавающей запятой<br/>
+9.DIGIT //Цифровой экран<br/>
+10.ALLINPUT //(Все входящие данные)<br/>
+11.URL //Строка браузера URL<br/>
+12.RCE //Функции Благословенного RCE.Framework<br/>
+<br/>
+HIC function _Report($str)<br/>
+CMD function сКлючь()<br/>
+HIC function arrAllEventIncomeParametrsDefault()<br/>
+CMD function сЗаменаСлэшУЕ($_сВход)<br/>
+GENRE function мЖанр_мЯзык_мТранскрипция($сВход) //inspired by Ferry Corsten and Armin van Buuren<br/>
+PHRASE function сНачДоСимвола($_сВход, $с_Символ='?') // Слово<br/>
+PHRASE function сНачОтСимвола($_сВход, $с_Символ='?') // Слово<br/>
+PHRASE function сНачОтДоСимвола($_сСтр, $_сОт, $_сДо, $_nu1BeginOffset=1)<br/>
+PHRASE function сРеверс($_сСтр)<br/>
+PHRASE function сКонцОтДоСимвола($_сСтр, $_сОт, $_сДо, $_nu1BeginOffset=1)<br/>
+CMD function мУрлРазобратьПоток($_сСтр) 	//Разобрать стрим. Сергею Корякину и его коллеге в Ролексе Вадим Раскумандрину<br/>
+PHRASE function сКонцДоСимвола($_сСтр, $_сОт)<br/>
+SOCK function фCreateListen_lnSock($_сСтр)<br/>
+GENRE function фЖанрОтСлушателя($мВозможныеЖанры, $_сЖанрОтСлушателя)<br/>
+MANY function фДубль($_м_оСтанция, $_оСтанция) // ifDoubles - will compare all genres of station and station name. <br/>
+MANY function фУникальный($мОбработанныеСвойства, $_сТекущееСвойство)<br/>
+GENRE function мФразы($_сФраза) /* Could be inputed by anyone and after that used in pfrase inspired Armin van Buuren */<br/>
+PHRASE function сДляСравнения($с_Вход)<br/>
+GENRE  function сДляСравнения($с_Вход)<br/>
+PHRASE function мСобратьФразы($_сВход, $_сБолМал='Нетрог') //'Бол'/'Мал'/'Нетрог'/'МалДиректор'<br/>
+О2О function мСобратьO2o($_сВход) // Слово<br/>
+PHRASE function сДоСимвола($_сВход, $с_Символ='?') // Слово<br/>
+PHRASE function сОтСимвола($_сВход, $с_Символ='?') // Слово<br/>
+PHRASE function чРосХэш($_сВход) // <br/>
+FLOAT function intRoundUp($_float)<br/>
+DIGIT function strNDigit($_intN, $_str, $strPos="fromBegin", $_strNULLSymbol='_') //suffix/prefix<br/>
+DIGIT function strNDigitVisible($_intN, $_str, $_strShowFrom='fromEnd')  //fromEnd/FromBegin<br/>
+DIGIT function strNDigitMainTrace($_float)<br/>
+DIGIT function strNDigitMicroTrace($_int)<br/>
+PHRASE function сПреобразовать($_сСтрока, $_сНаправление="вСтроку") //:вСтроку/вКоманду<br/>
+PHRASE function сКодировать($_сСтрокаДляКодирования, $_сДействие='к', $_сКлючь="HiFiIntelligentClub") //E or  /d<br/>
+PHRASE function strEncode2($_str)<br/>
+PHRASE function strEncode($_strString, $_strKey, $_strAct='e') //E or  /d<br/>
+PHRASE function rmLb($_str)<br/>
+PHRASE function bIzEvent($_strEvent, $_strRequest)<br/>
+CMD function arrEventLink($_arrParams, $_strGroove, $_strGrooveData='', $_bIzClearName=false, $strPage=0)<br/>
+CMD function strQuery($_strEvent, $_strRequest)<br/>
+ALLINPUT /*!*/function strSafeUsers($_strRequest)<br/>
+/*function _ExitOnUndefunedAction($_strIncomeName)<br/>
+CMD function arrGetEventSetter()<br/>
+CMD function arrEventParams2Array($_strQuery)<br/>
+CMD function arrRestrictAndReportActionAndParametrs($_arrIncome, $_strReplaceName='', $_strReplaceValue='')<br/>
+CMD function arrPrepare($_strQuery, $_arrDataTypes=array())<br/>
+CMD function arrPrepare2($_strQuery, $_arrDataTypes=array())<br/>
+URL function strGetDomainName()<br/>
+URL function strGetServerName()<br/>
+HIC function strGetDefaultLanguage()<br/>
+RCE function strParType($_strParName)<br/>
+CMD function strArrayRec2JS($_arrParams, $_strLayerName='', $bIzFormat=false, $strFormatLR='')<br/>
+CMD function strArray2JS($_arrParams, $_strArrName='')<br/>
+О2О function _DropTheSessionDust()<br/>
+<br/><br/>
